@@ -1,0 +1,38 @@
+# Environment variables with sensitive data
+.env
+config.php
+*.lock
+config.local.php
+
+# Vendor dependencies
+vendor/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+error_log
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# PHP CS Fixer cache
+.php-cs-fixer.cache
+
+AUDIT_SUMMARY.md
